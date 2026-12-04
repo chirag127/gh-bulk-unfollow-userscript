@@ -8,9 +8,9 @@
 // @match        https://github.com/*
 // @icon         https://github.com/favicon.ico
 // @homepageURL  https://github.com/chirag127/gh-bulk-unfollow-userscript
-// @supportURL   https://github.com/chirag127/gh-bulk-unfollow-userscript/issues
-// @downloadURL  https://github.com/chirag127/gh-bulk-unfollow-userscript/raw/main/gh-bulk-unfollow-userscript.user.js
-// @updateURL    https://github.com/chirag127/gh-bulk-unfollow-userscript/raw/main/gh-bulk-unfollow-userscript.user.js
+// @supportURL  https://github.com/chirag127/gh-bulk-unfollow-userscript/issues
+// @downloadURL  https://raw.githubusercontent.com/chirag127/gh-bulk-unfollow-userscript/main/gh-bulk-unfollow.user.js
+// @updateURL  https://raw.githubusercontent.com/chirag127/gh-bulk-unfollow-userscript/main/gh-bulk-unfollow.user.js
 // @grant        none
 // @noframes
 // @run-at       document-idle
