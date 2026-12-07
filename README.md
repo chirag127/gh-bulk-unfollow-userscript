@@ -36,6 +36,20 @@ Unfollowing is immediate. A bad token can fail partway through; the log marks ev
 
 The script acts with your own signed-in session against your own account. It is not an anti-bot bypass - it uses the same endpoints the site's own page uses.
 
+## Test
+
+No build and no test suite. Syntax check: `node --check gh-bulk-unfollow.user.js` (prints nothing on success). Then test in a browser on a small cap (for example 5).
+
+## Configuration
+
+Settings live in `localStorage` key `ghbu.settings.v1`: `cap` (default 50, hard limit 500), `concurrency` (3) and `whitelist`.
+
+## Project layout
+
+- `gh-bulk-unfollow.user.js` - the product.
+- `gh-bulk-unfollow-userscript.user.js` - identical copy.
+- `AGENTS.md` - agent rules. `okf/` - knowledge bundle.
+
 ## Documentation
 
 See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
