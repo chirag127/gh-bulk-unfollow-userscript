@@ -16,7 +16,7 @@ Read the shared **[userscript install guide](https://github.com/chirag127/usersc
 
 ## Use
 
-1. Open github.com signed in and press **Alt+Shift+F** (panel is on the top right).
+1. Open github.com signed in; the panel appears at the top right. **Alt+Shift+F** hides or shows it.
 2. Set the cap and whitelist, then press **Scan following**.
 3. Review the queue, untick anyone to keep, then press **Unfollow N** once to confirm.
 4. Watch the per-login status column; **Pause** / **Stop** work mid-run.
@@ -42,7 +42,7 @@ No build and no test suite. Syntax check: `node --check gh-bulk-unfollow.user.js
 
 ## Configuration
 
-Settings live in `localStorage` key `ghbu.settings.v1`: `cap` (default 50, hard limit 500), `concurrency` (3) and `whitelist`.
+Settings live in `localStorage` key `ghbu.settings.v1`: `cap` (default 50, hard limit 500), `concurrency` (default 3, range 1-5, the "Parallel workers" field) and `whitelist`.
 
 ## Project layout
 
@@ -52,7 +52,7 @@ Settings live in `localStorage` key `ghbu.settings.v1`: `cap` (default 50, hard 
 
 ## Documentation
 
-See the [migration documentation](../../docs/migration.md) for source provenance, installation migration, and verification commands.
+See the [migration documentation](https://github.com/chirag127/userscripts/blob/main/docs/migration.md) for source provenance, installation migration, and verification commands.
 
 ## License
 
